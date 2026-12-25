@@ -69,6 +69,18 @@ If you use either the dataset or any of the VADER sentiment analysis tools (VADE
 Installation
 ====================================
 
+Streamlit web app
+-----------------
+
+Run the local web interface to analyze individual texts or newline-separated
+batches::
+
+    > pip install -r requirements.txt
+    > streamlit run app.py
+
+Streamlit will print the local URL to open in your browser (usually
+``http://localhost:8501``).
+
 There are a couple of ways to install and use VADER sentiment:  
 
 #. The simplest is to use the command line to do an installation from `[PyPI] <https://pypi.python.org/pypi/vaderSentiment>`_ using pip, e.g., 
